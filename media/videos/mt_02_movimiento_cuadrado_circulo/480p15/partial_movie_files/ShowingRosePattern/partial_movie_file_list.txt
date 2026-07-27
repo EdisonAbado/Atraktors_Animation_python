@@ -1,0 +1,3 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_02_movimiento_cuadrado_circulo/480p15/partial_movie_files/ShowingRosePattern/1584795214_770693984_223132457.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_02_movimiento_cuadrado_circulo/480p15/partial_movie_files/ShowingRosePattern/4072820271_2834709167_209066849.mp4'

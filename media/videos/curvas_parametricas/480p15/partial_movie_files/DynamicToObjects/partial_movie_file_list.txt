@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/curvas_parametricas/480p15/partial_movie_files/DynamicToObjects/1584795214_3891034414_223132457.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/curvas_parametricas/480p15/partial_movie_files/DynamicToObjects/4072820271_3279501962_605793187.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/curvas_parametricas/480p15/partial_movie_files/DynamicToObjects/4072820271_761895952_605793187.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/curvas_parametricas/480p15/partial_movie_files/DynamicToObjects/4072820271_1580219831_605793187.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/curvas_parametricas/480p15/partial_movie_files/DynamicToObjects/4072820271_815818341_605793187.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/curvas_parametricas/480p15/partial_movie_files/DynamicToObjects/4072820271_2844360058_1936521875.mp4'

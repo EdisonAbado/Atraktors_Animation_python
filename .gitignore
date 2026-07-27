@@ -1,0 +1,39 @@
+# 1. Ignorar absolutamente todo
+*
+# 2. Permitir buscar dentro de los directorios
+!*/
+
+# 3. Archivos base del repositorio
+!.gitignore
+!README.md
+
+# 4. Lenguajes y código fuente permitidos
+# Python
+!*.py
+# C, C++ y Microcontroladores
+!*.c
+!*.h
+!*.cpp
+!*.hpp
+!*.ino
+# Matlab / Simulink
+!*.m
+!*.slx
+!*.mdl
+# Ensamblador
+!*.asm
+!*.s
+# LaTeX
+!*.tex
+!*.bib
+!*.sty
+!*.cls
+
+# Netlist
+!*.net
+!*.gbr
+!*.drl
+!*.rpt
+
+# Otros archivos
+!*.txt

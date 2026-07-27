@@ -1,0 +1,3 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_05_curvas_ejex_mov/1080p60/partial_movie_files/LorenzAttractorScene/2321866905_2544054772_223132457.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_05_curvas_ejex_mov/1080p60/partial_movie_files/LorenzAttractorScene/2184157932_495169573_2504581854.mp4'

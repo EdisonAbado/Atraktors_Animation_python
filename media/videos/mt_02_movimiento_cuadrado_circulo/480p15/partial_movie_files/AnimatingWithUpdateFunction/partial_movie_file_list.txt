@@ -1,0 +1,4 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_02_movimiento_cuadrado_circulo/480p15/partial_movie_files/AnimatingWithUpdateFunction/1584795214_396183714_223132457.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_02_movimiento_cuadrado_circulo/480p15/partial_movie_files/AnimatingWithUpdateFunction/4072820271_1205892990_709213926.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_02_movimiento_cuadrado_circulo/480p15/partial_movie_files/AnimatingWithUpdateFunction/4072820271_1391709230_1313377221.mp4'

@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_02_movimiento_cuadrado_circulo/1080p60/partial_movie_files/TwoTransforms/2257293077_3286516653_3481380946.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_02_movimiento_cuadrado_circulo/1080p60/partial_movie_files/TwoTransforms/2135761390_2755612354_3481380946.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_02_movimiento_cuadrado_circulo/1080p60/partial_movie_files/TwoTransforms/2135761390_118436595_3481380946.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_02_movimiento_cuadrado_circulo/1080p60/partial_movie_files/TwoTransforms/2135761390_3394500337_631829896.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_02_movimiento_cuadrado_circulo/1080p60/partial_movie_files/TwoTransforms/2135761390_3152080633_622240751.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_02_movimiento_cuadrado_circulo/1080p60/partial_movie_files/TwoTransforms/2135761390_2043410370_1909981450.mp4'
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_02_movimiento_cuadrado_circulo/1080p60/partial_movie_files/TwoTransforms/2135761390_1570027136_2692739811.mp4'

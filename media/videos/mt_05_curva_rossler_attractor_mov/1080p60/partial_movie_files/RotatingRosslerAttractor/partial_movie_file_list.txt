@@ -1,0 +1,2 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/grishap/Documentos/python_animation_math/media/videos/mt_05_curva_rossler_attractor_mov/1080p60/partial_movie_files/RotatingRosslerAttractor/2757469432_1679424196_729892282.mp4'
